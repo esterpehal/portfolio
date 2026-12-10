@@ -9,6 +9,34 @@ const artworksData = [
   // PAINTINGS
   // ==========================================
   {
+    id: "painting-passion",
+    title: "Passion",
+    czechTitle: "Passion",
+    category: "paintings",
+    categoryLabel: "Paintings",
+    year: "2026",
+    medium: "Digital Still Life Painting",
+    dimensions: "847 × 1184 px",
+    image: "PASSION.jpg",
+    thumbnail: "thumbnails/PASSION.jpg",
+    description: "Expressive still life painting of a squeezed crimson oil paint tube emerging from deep black.",
+    aspectClass: "portrait-aspect"
+  },
+  {
+    id: "painting-come-home",
+    title: "Come Home",
+    czechTitle: "Come Home",
+    category: "paintings",
+    categoryLabel: "Paintings",
+    year: "2026",
+    medium: "Digital Environment Painting",
+    dimensions: "1410 × 2064 px",
+    image: "COME HOME.jpg",
+    thumbnail: "thumbnails/COME HOME.jpg",
+    description: "Atmospheric architectural painting of an apartment facade opening toward a glowing crimson eclipse.",
+    aspectClass: "portrait-aspect"
+  },
+  {
     id: "painting-deer-mother",
     title: "Deer Mother",
     czechTitle: "Jelení máma",
@@ -111,6 +139,20 @@ const artworksData = [
   // CHARACTER ART
   // ==========================================
   {
+    id: "char-murmur",
+    title: "Murmur",
+    czechTitle: "Murmur",
+    category: "character-art",
+    categoryLabel: "Character Art",
+    year: "2026",
+    medium: "Digital Character Art",
+    dimensions: "1862 × 1619 px",
+    image: "MURMUR.PNG",
+    thumbnail: "thumbnails/MURMUR.jpg",
+    description: "Stylized character illustration of a horned, hooved figure in a sharp tan suit with a cigarette and eight-ball cane.",
+    aspectClass: "square-aspect"
+  },
+  {
     id: "char-angelic-agents",
     title: "Angelic Agents",
     czechTitle: "Andělští agenti",
@@ -198,6 +240,20 @@ const artworksData = [
   // ==========================================
   // SKETCHES & STUDIES
   // ==========================================
+  {
+    id: "sketch-expressions",
+    title: "Character Expressions Sheet",
+    czechTitle: "Exprese postavy",
+    category: "sketches",
+    categoryLabel: "Sketches & Studies",
+    year: "2026",
+    medium: "Character Expression Sheet",
+    dimensions: "2632 × 1921 px",
+    image: "EXPRESSIONS.PNG",
+    thumbnail: "thumbnails/EXPRESSIONS.jpg",
+    description: "Detailed facial expression and wing/halo reaction sheet for character animation.",
+    aspectClass: "wide-aspect"
+  },
   {
     id: "sketch-turnaround",
     title: "Character Turnaround Sheet",
@@ -298,6 +354,15 @@ const videoCatalog = {
     ratioClass: "ratio-4-3",
     meta: ["Animation Loop", "17s"],
     description: ""
+  },
+  amen: {
+    title: "The AMEN — 2nd Year Test Animatic",
+    runtime: "2m 41s",
+    srcMp4: "amen_animatic.mp4",
+    srcMov: "",
+    ratioClass: "ratio-16-9",
+    meta: ["2D Animatic", "2m 41s"],
+    description: ""
   }
 };
 
@@ -396,7 +461,7 @@ function setupVideoPlayer() {
     videoElem.loop = (type === "drawing" || type === "opposites");
     videoElem.innerHTML = `
       <source src="${data.srcMp4}" type="video/mp4">
-      <source src="${data.srcMov}" type="video/quicktime">
+      ${data.srcMov ? `<source src="${data.srcMov}" type="video/quicktime">` : ""}
       Your browser does not support HTML5 video.
     `;
     videoElem.load();
