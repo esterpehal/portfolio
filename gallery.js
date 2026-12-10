@@ -181,20 +181,6 @@ const artworksData = [
     aspectClass: "wide-aspect"
   },
   {
-    id: "char-mobster",
-    title: "Little Mobster",
-    czechTitle: "Malý mafián",
-    category: "character-art",
-    categoryLabel: "Character Art",
-    year: "2024",
-    medium: "Digital Character Design",
-    dimensions: "1658 × 2015 px",
-    image: "little mobster.PNG",
-    thumbnail: "thumbnails/little mobster.jpg",
-    description: "Formidable demon underworld boss in a crisp tailored three-piece suit, equipped with a cane and bloody brass knuckles.",
-    aspectClass: "portrait-aspect"
-  },
-  {
     id: "char-ussr",
     title: "Boar General (USSR)",
     czechTitle: "Divočák generál",

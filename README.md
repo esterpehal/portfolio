@@ -11,7 +11,7 @@ An aspiring concept artist and illustrator based in Prague, specializing in styl
 ### Portfolio Overview
 - **2D Animation**: Featured semestral project (`AVE 2`), process loops (`Endless Drawing`), animation loops (`Opposites Attract`), and `The AMEN — 2nd Year Test Animatic`
 - **Paintings**: Atmospheric digital environment paintings and studies (*Passion*, *Come Home*, *Deer Mother*, *Blue Panel House*, *Angel on a Wire*, *Nostalgic View*, *Somewhere Far*, *Eggs*, *Unknown Horseman*)
-- **Character Art**: Stylized character illustrations and concept designs (*Murmur*, *LocalXExpat*, *Angelic Agents*, *Nurses at Karlovo Náměstí*, *Little Mobster*, *Boar General (USSR)*, *Princesses / Royal Guard*)
+- **Character Art**: Stylized character illustrations and concept designs (*Murmur*, *LocalXExpat*, *Angelic Agents*, *Nurses at Karlovo Náměstí*, *Boar General (USSR)*, *Princesses / Royal Guard*)
 - **Sketches & Studies**: Model sheets, character expression sheets, emotional expression studies, and ink caricatures
 
 ### Education
